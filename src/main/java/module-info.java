@@ -1,3 +1,4 @@
-module com.example.test {
+
+module com.features {
     requires java.logging;
 }
